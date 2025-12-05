@@ -1,2 +1,5 @@
 *.png
 pictures/
+!a.png
+pictures/*
+!pictures/cake1.jpg
